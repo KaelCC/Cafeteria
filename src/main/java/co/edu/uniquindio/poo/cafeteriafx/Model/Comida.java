@@ -1,0 +1,8 @@
+package co.edu.uniquindio.poo.cafeteriafx.Model;
+
+public class Comida extends Producto {
+
+    public Comida(String nombre, double precio) {
+        super(nombre, precio);
+    }
+}
